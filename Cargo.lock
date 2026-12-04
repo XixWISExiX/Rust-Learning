@@ -9,6 +9,10 @@ version = "0.1.0"
 [[package]]
 name = "advanced_features"
 version = "0.1.0"
+dependencies = [
+ "hello_macro",
+ "hello_macro_derive",
+]
 
 [[package]]
 name = "ahash"
@@ -403,6 +407,18 @@ dependencies = [
 [[package]]
 name = "hello-cargo"
 version = "0.1.0"
+
+[[package]]
+name = "hello_macro"
+version = "0.1.0"
+
+[[package]]
+name = "hello_macro_derive"
+version = "0.1.0"
+dependencies = [
+ "quote",
+ "syn 2.0.119",
+]
 
 [[package]]
 name = "html5ever"
