@@ -71,7 +71,6 @@ quote = "1.0"
 TLDR: look at the format of the hello_macro crate and adjust it as needed.
 
 
-
 # Topics
 
 - Unsafe Rust
